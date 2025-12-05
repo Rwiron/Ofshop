@@ -1,0 +1,1 @@
+export { generateReceiptPDF } from './receiptGenerator';
